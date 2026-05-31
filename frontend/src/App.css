@@ -1,5 +1,7 @@
 .App {
   min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
 }
 
 .App-link {
@@ -9,10 +11,26 @@
 /* Smooth scroll behavior */
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 /* Remove default margins */
 body {
   margin: 0;
   padding: 0;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* Ensure all containers are responsive */
+* {
+  max-width: 100%;
+}
+
+/* Mobile responsive container */
+@media (max-width: 768px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
 }

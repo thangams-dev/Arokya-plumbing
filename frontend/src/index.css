@@ -2,6 +2,10 @@
 @tailwind components;
 @tailwind utilities;
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     font-family:
@@ -10,6 +14,8 @@ body {
         sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    width: 100%;
 }
 
 code {
@@ -112,4 +118,22 @@ code {
         border-top-color: inherit;
         border-bottom-color: inherit;
     }
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Prevent horizontal scroll */
+html {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* Container responsive fix */
+.container {
+    width: 100%;
+    max-width: 100%;
 }

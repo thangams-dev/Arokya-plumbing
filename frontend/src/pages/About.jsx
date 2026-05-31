@@ -54,7 +54,7 @@ const About = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-gradient-to-b from-blue-50 to-sky-50">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-blue-600 to-blue-800 text-white py-20">
         <div className="container mx-auto px-4">
@@ -70,13 +70,13 @@ const About = () => {
       </section>
 
       {/* Owner Introduction */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-gradient-to-b from-blue-50 to-sky-50">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div>
                 <img 
-                  src="https://customer-assets.emergentagent.com/job_0a4e7e73-b41d-41f4-a4cf-d2acc0d473de/artifacts/o09ckmok_Apc-logo.png"
+                  src="https://customer-assets.emergentagent.com/job_sathish-plumbing/artifacts/xjgy9d2v_ChatGPT%20Image%20May%2031%2C%202026%2C%2012_37_03%20PM.png"
                   alt="Arokya Plumbing" 
                   className="rounded-lg shadow-xl w-full max-w-md mx-auto"
                 />
@@ -136,7 +136,7 @@ const About = () => {
       </section>
 
       {/* Our Story */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-gradient-to-b from-sky-100 to-blue-50">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-8 text-center">
@@ -191,7 +191,7 @@ const About = () => {
       </section>
 
       {/* Our Values */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-gradient-to-b from-sky-100 to-blue-50">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-12 text-center">
             Our Core Values
@@ -235,7 +235,7 @@ const About = () => {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-gradient-to-b from-sky-100 to-blue-50">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-8 text-center">

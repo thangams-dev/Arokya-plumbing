@@ -23,7 +23,7 @@ const Header = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3">
             <img 
-              src="https://customer-assets.emergentagent.com/job_0a4e7e73-b41d-41f4-a4cf-d2acc0d473de/artifacts/o09ckmok_Apc-logo.png" 
+              src="https://customer-assets.emergentagent.com/job_sathish-plumbing/artifacts/xjgy9d2v_ChatGPT%20Image%20May%2031%2C%202026%2C%2012_37_03%20PM.png" 
               alt="Arokya Plumbing Contractor" 
               className="h-14 w-14 object-contain"
             />

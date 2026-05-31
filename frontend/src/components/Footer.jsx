@@ -11,7 +11,7 @@ const Footer = () => {
           <div>
             <div className="flex items-center space-x-3 mb-4">
               <img 
-                src="https://customer-assets.emergentagent.com/job_0a4e7e73-b41d-41f4-a4cf-d2acc0d473de/artifacts/o09ckmok_Apc-logo.png" 
+                src="https://customer-assets.emergentagent.com/job_sathish-plumbing/artifacts/xjgy9d2v_ChatGPT%20Image%20May%2031%2C%202026%2C%2012_37_03%20PM.png" 
                 alt="Arokya Plumbing" 
                 className="h-12 w-12 object-contain bg-white rounded-full p-1"
               />

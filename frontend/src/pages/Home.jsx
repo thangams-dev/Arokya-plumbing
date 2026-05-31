@@ -92,7 +92,7 @@ const Home = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-50 to-white py-20 overflow-hidden">
+      <section className="relative bg-gradient-to-br from-blue-50 via-sky-50 to-blue-100 py-20 overflow-hidden">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
@@ -131,6 +131,41 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Banner Section */}
+      <section className="w-full bg-gradient-to-r from-blue-600 via-blue-500 to-blue-700 py-12 md:py-16 overflow-hidden">
+        <div className="container mx-auto px-4">
+          <div className="grid md:grid-cols-2 gap-8 items-center">
+            <div className="text-white text-center md:text-left order-2 md:order-1">
+              <h2 className="text-3xl md:text-5xl font-bold mb-4 leading-tight">
+                AROKYA PLUMBING<br />
+                <span className="text-sky-200">CONTRACTORS</span>
+              </h2>
+              <p className="text-lg md:text-xl text-blue-100 mb-6">
+                Trusted Plumbing Experts Serving Coimbatore for 23+ Years
+              </p>
+              <div className="flex flex-wrap gap-3 justify-center md:justify-start">
+                <div className="bg-white/20 backdrop-blur px-4 py-2 rounded-full text-sm font-semibold">
+                  ✓ Licensed Professionals
+                </div>
+                <div className="bg-white/20 backdrop-blur px-4 py-2 rounded-full text-sm font-semibold">
+                  ✓ 24/7 Available
+                </div>
+                <div className="bg-white/20 backdrop-blur px-4 py-2 rounded-full text-sm font-semibold">
+                  ✓ 3000+ Projects
+                </div>
+              </div>
+            </div>
+            <div className="flex justify-center order-1 md:order-2">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_sathish-plumbing/artifacts/xjgy9d2v_ChatGPT%20Image%20May%2031%2C%202026%2C%2012_37_03%20PM.png" 
+                alt="Arokya Plumbing Logo" 
+                className="w-48 h-48 md:w-64 md:h-64 object-contain drop-shadow-2xl"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Stats Section */}
       <section className="bg-blue-600 py-12">
         <div className="container mx-auto px-4">
@@ -146,7 +181,7 @@ const Home = () => {
       </section>
 
       {/* About Section */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-gradient-to-b from-sky-50 to-blue-50">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-6">
@@ -163,7 +198,7 @@ const Home = () => {
       </section>
 
       {/* Services Section */}
-      <section className="py-20 bg-blue-50">
+      <section className="py-20 bg-gradient-to-b from-blue-50 to-sky-100">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
@@ -200,7 +235,7 @@ const Home = () => {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-gradient-to-b from-sky-100 to-blue-50">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-12 text-center">
             Why Choose Us?
@@ -232,7 +267,7 @@ const Home = () => {
       </section>
 
       {/* Testimonials Section */}
-      <section className="py-20 bg-blue-50">
+      <section className="py-20 bg-gradient-to-b from-blue-50 to-sky-100">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
@@ -283,7 +318,7 @@ const Home = () => {
       </section>
 
       {/* Service Area Map */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-gradient-to-b from-sky-100 to-blue-50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
