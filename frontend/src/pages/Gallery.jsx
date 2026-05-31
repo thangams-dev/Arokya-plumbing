@@ -6,34 +6,19 @@ import { Phone } from 'lucide-react';
 const Gallery = () => {
   const projects = [
     {
-      image: 'https://images.unsplash.com/photo-1646009445351-b8192e095f3a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxwbHVtYmluZyUyMHdvcmt8ZW58MHx8fHwxNzgwMTk4NzUwfDA&ixlib=rb-4.1.0&q=85',
-      title: 'Residential Plumbing Installation',
-      description: 'Complete plumbing system for new residential building'
+      image: 'https://customer-assets.emergentagent.com/job_sathish-plumbing/artifacts/k9vtru0e_ap4.jpg',
+      title: 'RO Water Filtration System',
+      description: 'Complete installation of industrial RO water purification system with pressure gauges and monitoring controls'
     },
     {
-      image: 'https://images.pexels.com/photos/29274530/pexels-photo-29274530.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
-      title: 'Commercial Building Project',
-      description: 'Large-scale commercial plumbing installation'
+      image: 'https://customer-assets.emergentagent.com/job_sathish-plumbing/artifacts/sgc6sq89_ap3.jpg',
+      title: 'Rooftop Water Tank Setup',
+      description: 'Multi-tank water storage installation with complete pipeline distribution system on rooftop'
     },
     {
-      image: 'https://images.pexels.com/photos/14598653/pexels-photo-14598653.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
-      title: 'Bathroom Renovation',
-      description: 'Modern bathroom fixture installation and renovation'
-    },
-    {
-      image: 'https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwzfHxwbHVtYmVyJTIwaW5zdGFsbGF0aW9ufGVufDB8fHx8MTc4MDE5ODc1NXww&ixlib=rb-4.1.0&q=85',
-      title: 'Pipe Installation Work',
-      description: 'Professional pipe fitting and installation service'
-    },
-    {
-      image: 'https://images.unsplash.com/photo-1676210134188-4c05dd172f89?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwxfHxwbHVtYmVyJTIwaW5zdGFsbGF0aW9ufGVufDB8fHx8MTc4MDE5ODc1NXww&ixlib=rb-4.1.0&q=85',
-      title: 'Water Supply System',
-      description: 'Water supply line installation and maintenance'
-    },
-    {
-      image: 'https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
-      title: 'Building Plumbing Work',
-      description: 'Complete plumbing work for educational institution'
+      image: 'https://customer-assets.emergentagent.com/job_sathish-plumbing/artifacts/sy35ltjh_ap2.jpg',
+      title: 'Premium Commercial Restroom',
+      description: 'Luxury commercial washroom installation with marble finish, mirror lighting, and modern fixtures'
     }
   ];
 
