@@ -19,6 +19,21 @@ const Gallery = () => {
       image: 'https://customer-assets.emergentagent.com/job_sathish-plumbing/artifacts/sy35ltjh_ap2.jpg',
       title: 'Premium Commercial Restroom',
       description: 'Luxury commercial washroom installation with marble finish, mirror lighting, and modern fixtures'
+    },
+    {
+      image: 'https://customer-assets.emergentagent.com/job_sathish-plumbing/artifacts/psezzlmr_ap6.jpg',
+      title: 'Industrial Water Treatment Plant',
+      description: 'Large-scale industrial water treatment system with pressure tanks, sand filters, and complete piping network'
+    },
+    {
+      image: 'https://customer-assets.emergentagent.com/job_sathish-plumbing/artifacts/qoxesbvd_ap5.jpg',
+      title: 'Under-Sink Water Purification',
+      description: 'Compact under-sink installation with water purifier units and seamless drainage connection'
+    },
+    {
+      image: 'https://customer-assets.emergentagent.com/job_sathish-plumbing/artifacts/3pvnba0w_ap1.jpg',
+      title: 'Rooftop Champion RO Plant',
+      description: 'Commercial-grade Champion RO water plant installation on rooftop with motor pump and distribution lines'
     }
   ];
 
@@ -64,7 +79,7 @@ const Gallery = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
-              Recent Projects
+              Our Completed Projects
             </h2>
             <p className="text-gray-700 max-w-2xl mx-auto">
               A showcase of our professional plumbing work for residential, commercial, and institutional clients
